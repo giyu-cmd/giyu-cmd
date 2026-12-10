@@ -60,8 +60,8 @@
 <!-- STATS:START -->
 - Contributions (last year): **217**
 - Of which private: **0**
-- Followers: **3**
-- Last updated: 2026-12-09 11:44 UTC
+- Followers: **2**
+- Last updated: 2026-12-10 14:38 UTC
 <!-- STATS:END -->
 
 <!-- FOOTER WAVE -->
